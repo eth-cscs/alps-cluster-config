@@ -35,9 +35,9 @@ packages:
       - '+rocm'
     require: fabrics=cxi,rxm,tcp
   libcxi:
-    version: ["git.release/shs-13.0.0=13.0.0"]
+    version: ["git.release/shs-13.1.0=13.1.0"]
   cxi-driver:
-    version: ["git.release/shs-13.0.0=13.0.0"]
+    version: ["git.release/shs-13.1.0=13.1.0"]
   cassini-headers:
-    version: ["git.release/shs-13.0.0=13.0.0"]
+    version: ["git.release/shs-13.1.0=13.1.0"]
 
